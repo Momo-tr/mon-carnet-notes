@@ -1,1 +1,3 @@
-# tache du jour : \n -Maitriser les commande de git \n -Configurer le depot distant 
+tache du jour : 
+Maitriser les commande de git 
+Configurer le depot distant 
