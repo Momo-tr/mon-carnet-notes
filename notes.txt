@@ -1,1 +1,1 @@
-amaon carnet de notes - jour 1 
+# tache du jour : \n -Maitriser les commande de git \n -Configurer le depot distant 
